@@ -1,54 +1,54 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T02:21:28+08:00",
+ "generated_at": "2026-12-08T03:56:46+08:00",
  "sources": {
   "mis": {
    "name": "證交所 MIS（市價、淨值、單位數）",
    "ok": true,
-   "as_of": "2026-12-04",
-   "fetched_at": "2026-12-05T02:21:28+08:00"
+   "as_of": "2026-12-07",
+   "fetched_at": "2026-12-08T03:56:46+08:00"
   },
   "twse_quotes": {
    "name": "證交所 每日收盤行情（上市成交量）",
    "ok": true,
-   "as_of": "2026-12-04",
-   "fetched_at": "2026-12-05T02:21:28+08:00"
+   "as_of": "2026-12-07",
+   "fetched_at": "2026-12-08T03:56:46+08:00"
   },
   "tpex_quotes": {
    "name": "櫃買中心 上櫃行情（上櫃成交量）",
    "ok": true,
-   "as_of": "2026-12-04",
-   "fetched_at": "2026-12-05T02:21:28+08:00"
+   "as_of": "2026-12-07",
+   "fetched_at": "2026-12-08T03:56:46+08:00"
   },
   "tdcc": {
    "name": "集保 股權分散表（受益人數）",
    "ok": true,
-   "as_of": "2026-11-27",
-   "fetched_at": "2026-12-05T02:21:28+08:00"
+   "as_of": "2026-12-04",
+   "fetched_at": "2026-12-08T03:56:46+08:00"
   },
   "twse_div": {
    "name": "證交所 除權息結果（配息）",
    "ok": true,
-   "as_of": "2026-12-05",
-   "fetched_at": "2026-12-05T02:21:28+08:00"
+   "as_of": "2026-12-08",
+   "fetched_at": "2026-12-08T03:56:46+08:00"
   },
   "tpex_div": {
    "name": "櫃買 除權息結果（配息）",
    "ok": true,
-   "as_of": "2026-12-05",
-   "fetched_at": "2026-12-05T02:21:28+08:00"
+   "as_of": "2026-12-08",
+   "fetched_at": "2026-12-08T03:56:46+08:00"
   },
   "twse_pre": {
    "name": "證交所 除權息預告",
    "ok": true,
    "as_of": null,
-   "fetched_at": "2026-12-05T02:21:28+08:00"
+   "fetched_at": "2026-12-08T03:56:46+08:00"
   },
   "tpex_pre": {
    "name": "櫃買 除權息預告",
    "ok": true,
    "as_of": null,
-   "fetched_at": "2026-12-05T02:21:28+08:00"
+   "fetched_at": "2026-12-08T03:56:46+08:00"
   }
  },
  "warnings": [],
@@ -59,25 +59,25 @@
    "type": "市值型",
    "market": "上市",
    "mis_name": "元大台灣50",
-   "price": 96.4,
-   "nav": 96.45,
-   "prem_src": -0.05,
-   "prev_nav": 99.08,
-   "units": 26576500000.0,
-   "units_chg": 0.0,
-   "quote_date": "2026-12-04",
-   "quote_time": "13:31:00",
-   "prem": -0.052,
-   "aum": 25633.03,
-   "volume": 100788,
-   "volume_date": "2026-12-04",
-   "holders": 4121503,
-   "holders_units": 26488500000.0,
-   "holders_date": "2026-11-27",
+   "price": 91.65,
+   "nav": 91.32,
+   "prem_src": 0.36,
+   "prev_nav": 96.44,
+   "units": 26597500000.0,
+   "units_chg": 21000000.0,
+   "quote_date": "2026-12-07",
+   "quote_time": "13:30:30",
+   "prem": 0.361,
+   "aum": 24288.84,
+   "volume": 218060,
+   "volume_date": "2026-12-07",
+   "holders": 4093111,
+   "holders_units": 26556500000.0,
+   "holders_date": "2026-12-04",
    "fee": {
-    "mgmt": 0.0676,
-    "custody": 0.027,
-    "total": 0.0945,
+    "mgmt": 0.0685,
+    "custody": 0.0271,
+    "total": 0.0956,
     "tiered": true,
     "note": "經理費：1,000億以下 0.15%、1,000–5,000億 0.10%、5,000億–1兆 0.08%、1兆以上 0.05%；保管費 1兆以下 0.03%、以上 0.025%",
     "source": "https://technews.tw/?p=1336386",
@@ -88,7 +88,7 @@
     "freq": "半年配",
     "ttm": 1.6,
     "count": 2,
-    "yield": 1.66,
+    "yield": 1.75,
     "last": {
      "date": "2026-07-21",
      "amount": 0.6
@@ -96,20 +96,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 83366,
-    "holders_w4": 379938,
-    "holders_w13": 577672,
-    "holders_w4_pct": 10.15,
-    "flow_w1": 887.79,
-    "flow_w4": 3046.02,
-    "flow_w13": 4044.68,
+    "date": "2026-12-04",
+    "holders_w1": -28392,
+    "holders_w4": 219102,
+    "holders_w13": 555734,
+    "holders_w4_pct": 5.66,
+    "flow_w1": 65.59,
+    "flow_w4": 2451.13,
+    "flow_w13": 4124.84,
     "weeks": [
-     [
-      "2026-09-04",
-      -6454,
-      -14.57
-     ],
      [
       "2026-09-11",
       -4905,
@@ -169,6 +164,11 @@
       "2026-11-27",
       83366,
       887.79
+     ],
+     [
+      "2026-12-04",
+      -28392,
+      65.59
      ]
     ]
    }
@@ -179,25 +179,25 @@
    "type": "高股息",
    "market": "上市",
    "mis_name": "元大高股息",
-   "price": 48.22,
-   "nav": 48.1,
-   "prem_src": 0.25,
-   "prev_nav": 49.04,
-   "units": 15710034000.0,
-   "units_chg": 3500000.0,
-   "quote_date": "2026-12-04",
-   "quote_time": "13:31:00",
-   "prem": 0.249,
-   "aum": 7556.53,
-   "volume": 28428,
-   "volume_date": "2026-12-04",
-   "holders": 1835357,
-   "holders_units": 15662034000.0,
-   "holders_date": "2026-11-27",
+   "price": 46.57,
+   "nav": 46.27,
+   "prem_src": 0.65,
+   "prev_nav": 48.1,
+   "units": 15758534000.0,
+   "units_chg": 48500000.0,
+   "quote_date": "2026-12-07",
+   "quote_time": "13:30:30",
+   "prem": 0.648,
+   "aum": 7291.47,
+   "volume": 66706,
+   "volume_date": "2026-12-07",
+   "holders": 1839548,
+   "holders_units": 15703034000.0,
+   "holders_date": "2026-12-04",
    "fee": {
-    "mgmt": 0.3024,
+    "mgmt": 0.3025,
     "custody": 0.035,
-    "total": 0.3374,
+    "total": 0.3375,
     "tiered": true,
     "note": "經理費：100億以下 0.40%、100–300億 0.34%、300億以上 0.30%；保管費 0.035%",
     "source": "https://www.yuantaetfs.com/product/detail/0056/",
@@ -208,7 +208,7 @@
     "freq": "季配",
     "ttm": 4.936,
     "count": 4,
-    "yield": 10.24,
+    "yield": 10.6,
     "last": {
      "date": "2026-10-22",
      "amount": 1.72
@@ -216,20 +216,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 20267,
-    "holders_w4": 82403,
-    "holders_w13": 179319,
-    "holders_w4_pct": 4.7,
-    "flow_w1": 146.34,
-    "flow_w4": 401.12,
-    "flow_w13": 785.37,
+    "date": "2026-12-04",
+    "holders_w1": 4191,
+    "holders_w4": 62955,
+    "holders_w13": 188345,
+    "holders_w4_pct": 3.54,
+    "flow_w1": 19.72,
+    "flow_w4": 323.87,
+    "flow_w13": 855.15,
     "weeks": [
-     [
-      "2026-09-04",
-      -4835,
-      -50.06
-     ],
      [
       "2026-09-11",
       2041,
@@ -289,6 +284,11 @@
       "2026-11-27",
       20267,
       146.34
+     ],
+     [
+      "2026-12-04",
+      4191,
+      19.72
      ]
     ]
    }
@@ -299,21 +299,21 @@
    "type": "高股息",
    "market": "上市",
    "mis_name": "國泰永續高股息(基金之配息來源可能為收益平準金且並無保證收益及配息)",
-   "price": 29.26,
-   "nav": 29.12,
-   "prem_src": 0.48,
-   "prev_nav": 29.74,
-   "units": 20374790000.0,
-   "units_chg": 11000000.0,
-   "quote_date": "2026-12-04",
-   "quote_time": "16:59:56",
-   "prem": 0.481,
-   "aum": 5933.14,
-   "volume": 40924,
-   "volume_date": "2026-12-04",
-   "holders": 1821957,
-   "holders_units": 20292790000.0,
-   "holders_date": "2026-11-27",
+   "price": 28.38,
+   "nav": 28.3,
+   "prem_src": 0.28,
+   "prev_nav": 29.12,
+   "units": 20377290000.0,
+   "units_chg": 2500000.0,
+   "quote_date": "2026-12-07",
+   "quote_time": "16:59:57",
+   "prem": 0.283,
+   "aum": 5766.77,
+   "volume": 73585,
+   "volume_date": "2026-12-07",
+   "holders": 1828147,
+   "holders_units": 20363790000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.25,
     "custody": 0.03,
@@ -328,7 +328,7 @@
     "freq": "季配",
     "ttm": 3.34,
     "count": 4,
-    "yield": 11.41,
+    "yield": 11.77,
     "last": {
      "date": "2026-11-17",
      "amount": 1.25
@@ -336,20 +336,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 16135,
-    "holders_w4": 110427,
-    "holders_w13": 150344,
-    "holders_w4_pct": 6.45,
-    "flow_w1": 54.68,
-    "flow_w4": 398.04,
-    "flow_w13": 447.49,
+    "date": "2026-12-04",
+    "holders_w1": 6190,
+    "holders_w4": 79927,
+    "holders_w13": 162571,
+    "holders_w4_pct": 4.57,
+    "flow_w1": 20.68,
+    "flow_w4": 291.2,
+    "flow_w13": 474.86,
     "weeks": [
-     [
-      "2026-09-04",
-      -6037,
-      -6.69
-     ],
      [
       "2026-09-11",
       309,
@@ -409,6 +404,11 @@
       "2026-11-27",
       16135,
       54.68
+     ],
+     [
+      "2026-12-04",
+      6190,
+      20.68
      ]
     ]
    }
@@ -419,21 +419,21 @@
    "type": "高股息",
    "market": "上市",
    "mis_name": "群益台灣精選高息",
-   "price": 28.05,
-   "nav": 27.89,
-   "prem_src": 0.57,
-   "prev_nav": 28.63,
-   "units": 20438135000.0,
-   "units_chg": 115500000.0,
-   "quote_date": "2026-12-04",
+   "price": 27.19,
+   "nav": 27.06,
+   "prem_src": 0.48,
+   "prev_nav": 27.89,
+   "units": 20523635000.0,
+   "units_chg": 85500000.0,
+   "quote_date": "2026-12-07",
    "quote_time": "15:00:00",
-   "prem": 0.574,
-   "aum": 5700.2,
-   "volume": 195194,
-   "volume_date": "2026-12-04",
-   "holders": 1552435,
-   "holders_units": 19893635000.0,
-   "holders_date": "2026-11-27",
+   "prem": 0.48,
+   "aum": 5553.7,
+   "volume": 209415,
+   "volume_date": "2026-12-07",
+   "holders": 1585675,
+   "holders_units": 20322635000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.3,
     "custody": 0.035,
@@ -448,7 +448,7 @@
     "freq": "季配",
     "ttm": 3.42,
     "count": 4,
-    "yield": 12.19,
+    "yield": 12.58,
     "last": {
      "date": "2026-09-16",
      "amount": 1.1
@@ -459,20 +459,15 @@
     }
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 18276,
-    "holders_w4": 53699,
-    "holders_w13": 177141,
-    "holders_w4_pct": 3.58,
-    "flow_w1": 83.17,
-    "flow_w4": 144.85,
-    "flow_w13": 535.1,
+    "date": "2026-12-04",
+    "holders_w1": 33240,
+    "holders_w4": 76493,
+    "holders_w13": 199678,
+    "holders_w4_pct": 5.07,
+    "flow_w1": 119.65,
+    "flow_w4": 256.52,
+    "flow_w13": 623.88,
     "weeks": [
-     [
-      "2026-09-04",
-      10703,
-      30.87
-     ],
      [
       "2026-09-11",
       33039,
@@ -532,6 +527,11 @@
       "2026-11-27",
       18276,
       83.17
+     ],
+     [
+      "2026-12-04",
+      33240,
+      119.65
      ]
     ]
    }
@@ -542,25 +542,25 @@
    "type": "市值型",
    "market": "上市",
    "mis_name": "富邦台50",
-   "price": 217.3,
-   "nav": 216.99,
-   "prem_src": 0.14,
-   "prev_nav": 222.92,
+   "price": 206.3,
+   "nav": 205.44,
+   "prem_src": 0.42,
+   "prev_nav": 216.99,
    "units": 1968040000.0,
-   "units_chg": 1000000.0,
-   "quote_date": "2026-12-04",
+   "units_chg": 0.0,
+   "quote_date": "2026-12-07",
    "quote_time": "17:05:00",
-   "prem": 0.143,
-   "aum": 4270.45,
-   "volume": 3214,
-   "volume_date": "2026-12-04",
-   "holders": 761130,
-   "holders_units": 1964040000.0,
-   "holders_date": "2026-11-27",
+   "prem": 0.419,
+   "aum": 4043.14,
+   "volume": 6611,
+   "volume_date": "2026-12-07",
+   "holders": 761821,
+   "holders_units": 1967040000.0,
+   "holders_date": "2026-12-04",
    "fee": {
-    "mgmt": 0.1117,
+    "mgmt": 0.1124,
     "custody": 0.03,
-    "total": 0.1417,
+    "total": 0.1424,
     "tiered": true,
     "note": "經理費：1,000億以下 0.15%、1,000–5,000億 0.10%、5,000億–1兆 0.08%、1兆以上 0.05%；保管費 1兆以下 0.03%、以上 0.025%",
     "source": "https://technews.tw/?p=1403153",
@@ -571,7 +571,7 @@
     "freq": "半年配",
     "ttm": 8.63,
     "count": 2,
-    "yield": 3.97,
+    "yield": 4.18,
     "last": {
      "date": "2026-11-17",
      "amount": 3.88
@@ -579,20 +579,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 2159,
-    "holders_w4": 33612,
-    "holders_w13": 47368,
-    "holders_w4_pct": 4.62,
-    "flow_w1": 28.16,
-    "flow_w4": 168.35,
-    "flow_w13": 229.09,
+    "date": "2026-12-04",
+    "holders_w1": 691,
+    "holders_w4": 19112,
+    "holders_w13": 48167,
+    "holders_w4_pct": 2.57,
+    "flow_w1": 6.51,
+    "flow_w4": 118.83,
+    "flow_w13": 234.36,
     "weeks": [
-     [
-      "2026-09-04",
-      -108,
-      1.24
-     ],
      [
       "2026-09-11",
       -670,
@@ -652,6 +647,11 @@
       "2026-11-27",
       2159,
       28.16
+     ],
+     [
+      "2026-12-04",
+      691,
+      6.51
      ]
     ]
    }
@@ -662,25 +662,25 @@
    "type": "主動式",
    "market": "上市",
    "mis_name": "主動統一台股增長",
-   "price": 23.13,
-   "nav": 23.24,
-   "prem_src": -0.47,
-   "prev_nav": 24.15,
-   "units": 12409709000.0,
-   "units_chg": -18500000.0,
-   "quote_date": "2026-12-04",
-   "quote_time": "16:59:57",
-   "prem": -0.473,
-   "aum": 2884.02,
-   "volume": 360797,
-   "volume_date": "2026-12-04",
-   "holders": 1038004,
-   "holders_units": 13050709000.0,
-   "holders_date": "2026-11-27",
+   "price": 21.3,
+   "nav": 21.54,
+   "prem_src": -1.11,
+   "prev_nav": 23.24,
+   "units": 12346709000.0,
+   "units_chg": -63000000.0,
+   "quote_date": "2026-12-07",
+   "quote_time": "16:59:56",
+   "prem": -1.114,
+   "aum": 2659.48,
+   "volume": 434482,
+   "volume_date": "2026-12-07",
+   "holders": 1026223,
+   "holders_units": 12428209000.0,
+   "holders_date": "2026-12-04",
    "fee": {
-    "mgmt": 1.0139,
-    "custody": 0.1014,
-    "total": 1.1153,
+    "mgmt": 1.015,
+    "custody": 0.1015,
+    "total": 1.1165,
     "tiered": true,
     "note": "經理費：200億以下 1.2%、超過部分 1.0%；保管費：200億以下 0.12%、超過部分 0.10%",
     "source": "https://school.gugu.fund/blog/ETF/6020135449",
@@ -691,7 +691,7 @@
     "freq": "季配",
     "ttm": 1.67,
     "count": 3,
-    "yield": 7.22,
+    "yield": 7.84,
     "last": {
      "date": "2026-09-16",
      "amount": 0.63
@@ -702,20 +702,15 @@
     }
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 13780,
-    "holders_w4": 67667,
-    "holders_w13": 54908,
-    "holders_w4_pct": 6.97,
-    "flow_w1": 373.61,
-    "flow_w4": 728.12,
-    "flow_w13": 684.09,
+    "date": "2026-12-04",
+    "holders_w1": -11781,
+    "holders_w4": 23836,
+    "holders_w13": 54411,
+    "holders_w4_pct": 2.38,
+    "flow_w1": -144.67,
+    "flow_w4": 454.81,
+    "flow_w13": 638.01,
     "weeks": [
-     [
-      "2026-09-04",
-      -11284,
-      -98.59
-     ],
      [
       "2026-09-11",
       -7520,
@@ -775,6 +770,11 @@
       "2026-11-27",
       13780,
       373.61
+     ],
+     [
+      "2026-12-04",
+      -11781,
+      -144.67
      ]
     ]
    }
@@ -785,21 +785,21 @@
    "type": "槓桿",
    "market": "上市",
    "mis_name": "元大台灣50正2",
-   "price": 27.38,
-   "nav": 27.39,
-   "prem_src": -0.04,
-   "prev_nav": 28.88,
-   "units": 10890848000.0,
-   "units_chg": -7000000.0,
-   "quote_date": "2026-12-04",
-   "quote_time": "13:31:00",
-   "prem": -0.037,
-   "aum": 2983.0,
-   "volume": 461165,
-   "volume_date": "2026-12-04",
-   "holders": 432062,
-   "holders_units": 11284348000.0,
-   "holders_date": "2026-11-27",
+   "price": 24.7,
+   "nav": 24.62,
+   "prem_src": 0.32,
+   "prev_nav": 27.11,
+   "units": 10958348000.0,
+   "units_chg": 67500000.0,
+   "quote_date": "2026-12-07",
+   "quote_time": "13:30:30",
+   "prem": 0.325,
+   "aum": 2697.95,
+   "volume": 709785,
+   "volume_date": "2026-12-07",
+   "holders": 412623,
+   "holders_units": 11027848000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 1.0,
     "custody": 0.04,
@@ -819,20 +819,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 13555,
-    "holders_w4": 76447,
-    "holders_w13": 113338,
-    "holders_w4_pct": 21.5,
-    "flow_w1": 260.42,
-    "flow_w4": 880.96,
-    "flow_w13": 1039.06,
+    "date": "2026-12-04",
+    "holders_w1": -19439,
+    "holders_w4": 22028,
+    "holders_w13": 97685,
+    "holders_w4_pct": 5.64,
+    "flow_w1": -70.26,
+    "flow_w4": 593.87,
+    "flow_w13": 1049.27,
     "weeks": [
-     [
-      "2026-09-04",
-      -3786,
-      -80.47
-     ],
      [
       "2026-09-11",
       -16356,
@@ -892,6 +887,11 @@
       "2026-11-27",
       13555,
       260.42
+     ],
+     [
+      "2026-12-04",
+      -19439,
+      -70.26
      ]
     ]
    }
@@ -902,21 +902,21 @@
    "type": "債券",
    "market": "上櫃",
    "mis_name": "群益ESG投等債20+",
-   "price": 14.24,
-   "nav": 14.249,
-   "prem_src": -0.06,
-   "prev_nav": 14.2347,
-   "units": 16167305000.0,
-   "units_chg": 10000000.0,
-   "quote_date": "2026-12-04",
+   "price": 14.23,
+   "nav": 14.2838,
+   "prem_src": -0.38,
+   "prev_nav": 14.3162,
+   "units": 16159805000.0,
+   "units_chg": -7500000.0,
+   "quote_date": "2026-12-07",
    "quote_time": "17:00:00",
-   "prem": -0.063,
-   "aum": 2303.68,
-   "volume": 29315,
-   "volume_date": "2026-12-04",
-   "holders": 195760,
-   "holders_units": 16158805000.0,
-   "holders_date": "2026-11-27",
+   "prem": -0.377,
+   "aum": 2308.23,
+   "volume": 34476,
+   "volume_date": "2026-12-07",
+   "holders": 195384,
+   "holders_units": 16157305000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.21,
     "custody": 0.0533,
@@ -942,39 +942,34 @@
     }
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": -2472,
-    "holders_w4": -10186,
-    "holders_w13": -17402,
-    "holders_w4_pct": -4.95,
-    "flow_w1": -20.88,
-    "flow_w4": -108.98,
-    "flow_w13": -142.68,
+    "date": "2026-12-04",
+    "holders_w1": -376,
+    "holders_w4": -6423,
+    "holders_w13": -17393,
+    "holders_w4_pct": -3.18,
+    "flow_w1": -0.21,
+    "flow_w4": -70.73,
+    "flow_w13": -142.99,
     "weeks": [
-     [
-      "2026-09-04",
-      -385,
-      0.07
-     ],
      [
       "2026-09-11",
       -754,
-      -10.9
+      -10.93
      ],
      [
       "2026-09-18",
       -917,
-      -5.13
+      -5.14
      ],
      [
       "2026-09-24",
       -915,
-      -10.9
+      -10.93
      ],
      [
       "2026-10-02",
       1057,
-      16.96
+      17.0
      ],
      [
       "2026-10-08",
@@ -1015,6 +1010,11 @@
       "2026-11-27",
       -2472,
       -20.88
+     ],
+     [
+      "2026-12-04",
+      -376,
+      -0.21
      ]
     ]
    }
@@ -1025,21 +1025,21 @@
    "type": "市值型",
    "market": "上市",
    "mis_name": "凱基台灣TOP50",
-   "price": 14.15,
-   "nav": 14.12,
-   "prem_src": 0.21,
-   "prev_nav": 14.5,
+   "price": 13.48,
+   "nav": 13.43,
+   "prem_src": 0.37,
+   "prev_nav": 14.12,
    "units": 15726344000.0,
-   "units_chg": 43500000.0,
-   "quote_date": "2026-12-04",
-   "quote_time": "17:00:01",
-   "prem": 0.212,
-   "aum": 2220.56,
-   "volume": 117665,
-   "volume_date": "2026-12-04",
-   "holders": 1019904,
-   "holders_units": 15450344000.0,
-   "holders_date": "2026-11-27",
+   "units_chg": 0.0,
+   "quote_date": "2026-12-07",
+   "quote_time": "17:00:02",
+   "prem": 0.372,
+   "aum": 2112.05,
+   "volume": 184685,
+   "volume_date": "2026-12-07",
+   "holders": 1021305,
+   "holders_units": 15682844000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.07,
     "custody": 0.027,
@@ -1059,20 +1059,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 1833,
-    "holders_w4": 27255,
-    "holders_w13": 103624,
-    "holders_w4_pct": 2.75,
-    "flow_w1": 41.11,
-    "flow_w4": 263.08,
-    "flow_w13": 514.72,
+    "date": "2026-12-04",
+    "holders_w1": 1401,
+    "holders_w4": 13823,
+    "holders_w13": 109355,
+    "holders_w4_pct": 1.37,
+    "flow_w1": 32.83,
+    "flow_w4": 220.58,
+    "flow_w13": 550.73,
     "weeks": [
-     [
-      "2026-09-04",
-      -4330,
-      -3.18
-     ],
      [
       "2026-09-11",
       -1170,
@@ -1132,6 +1127,11 @@
       "2026-11-27",
       1833,
       41.11
+     ],
+     [
+      "2026-12-04",
+      1401,
+      32.83
      ]
     ]
    }
@@ -1142,21 +1142,21 @@
    "type": "市值型",
    "market": "上市",
    "mis_name": "富邦科技",
-   "price": 55.9,
-   "nav": 56.16,
-   "prem_src": -0.46,
-   "prev_nav": 57.72,
+   "price": 53.0,
+   "nav": 53.12,
+   "prem_src": -0.23,
+   "prev_nav": 56.16,
    "units": 2714000000.0,
    "units_chg": 0.0,
-   "quote_date": "2026-12-04",
+   "quote_date": "2026-12-07",
    "quote_time": "17:05:00",
-   "prem": -0.463,
-   "aum": 1524.18,
-   "volume": 15323,
-   "volume_date": "2026-12-04",
-   "holders": 472418,
-   "holders_units": 2716500000.0,
-   "holders_date": "2026-11-27",
+   "prem": -0.226,
+   "aum": 1441.68,
+   "volume": 33364,
+   "volume_date": "2026-12-07",
+   "holders": 469099,
+   "holders_units": 2714000000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.15,
     "custody": 0.035,
@@ -1171,7 +1171,7 @@
     "freq": "年配",
     "ttm": 1.199,
     "count": 1,
-    "yield": 2.14,
+    "yield": 2.26,
     "last": {
      "date": "2026-04-20",
      "amount": 1.199
@@ -1179,20 +1179,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": -1825,
-    "holders_w4": 135,
-    "holders_w13": 11442,
-    "holders_w4_pct": 0.03,
-    "flow_w1": 1.61,
-    "flow_w4": 32.48,
-    "flow_w13": 69.56,
+    "date": "2026-12-04",
+    "holders_w1": -3319,
+    "holders_w4": -5881,
+    "holders_w13": 10787,
+    "holders_w4_pct": -1.24,
+    "flow_w1": -1.4,
+    "flow_w4": 12.48,
+    "flow_w13": 85.39,
     "weeks": [
-     [
-      "2026-09-04",
-      -2664,
-      -17.23
-     ],
      [
       "2026-09-11",
       -5021,
@@ -1252,6 +1247,11 @@
       "2026-11-27",
       -1825,
       1.61
+     ],
+     [
+      "2026-12-04",
+      -3319,
+      -1.4
      ]
     ]
    }
@@ -1262,21 +1262,21 @@
    "type": "高股息",
    "market": "上市",
    "mis_name": "復華台灣科技優息",
-   "price": 23.41,
-   "nav": 23.32,
-   "prem_src": 0.39,
-   "prev_nav": 23.87,
-   "units": 6325139000.0,
-   "units_chg": 15000000.0,
-   "quote_date": "2026-12-04",
-   "quote_time": "16:59:54",
-   "prem": 0.386,
-   "aum": 1475.02,
-   "volume": 37208,
-   "volume_date": "2026-12-04",
-   "holders": 516583,
-   "holders_units": 6274639000.0,
-   "holders_date": "2026-11-27",
+   "price": 22.53,
+   "nav": 22.47,
+   "prem_src": 0.27,
+   "prev_nav": 23.32,
+   "units": 6357139000.0,
+   "units_chg": 32000000.0,
+   "quote_date": "2026-12-07",
+   "quote_time": "16:59:51",
+   "prem": 0.267,
+   "aum": 1428.45,
+   "volume": 42935,
+   "volume_date": "2026-12-07",
+   "holders": 518256,
+   "holders_units": 6302139000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.3,
     "custody": 0.03,
@@ -1291,7 +1291,7 @@
     "freq": "月配",
     "ttm": 2.82,
     "count": 12,
-    "yield": 12.05,
+    "yield": 12.52,
     "last": {
      "date": "2026-11-18",
      "amount": 0.38
@@ -1302,20 +1302,15 @@
     }
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 2657,
-    "holders_w4": 26069,
-    "holders_w13": 72835,
-    "holders_w4_pct": 5.31,
-    "flow_w1": 15.11,
-    "flow_w4": 139.92,
-    "flow_w13": 320.47,
+    "date": "2026-12-04",
+    "holders_w1": 1673,
+    "holders_w4": 17527,
+    "holders_w13": 71609,
+    "holders_w4_pct": 3.5,
+    "flow_w1": 6.41,
+    "flow_w4": 91.12,
+    "flow_w13": 326.88,
     "weeks": [
-     [
-      "2026-09-04",
-      2899,
-      0.0
-     ],
      [
       "2026-09-11",
       6311,
@@ -1375,6 +1370,11 @@
       "2026-11-27",
       2657,
       15.11
+     ],
+     [
+      "2026-12-04",
+      1673,
+      6.41
      ]
     ]
    }
@@ -1385,21 +1385,21 @@
    "type": "高股息",
    "market": "上市",
    "mis_name": "群益半導體收益",
-   "price": 29.75,
-   "nav": 29.73,
-   "prem_src": 0.07,
-   "prev_nav": 30.52,
+   "price": 28.34,
+   "nav": 28.35,
+   "prem_src": -0.04,
+   "prev_nav": 29.73,
    "units": 2341897000.0,
    "units_chg": 0.0,
-   "quote_date": "2026-12-04",
+   "quote_date": "2026-12-07",
    "quote_time": "15:00:00",
-   "prem": 0.067,
-   "aum": 696.25,
-   "volume": 20918,
-   "volume_date": "2026-12-04",
-   "holders": 249503,
-   "holders_units": 2333897000.0,
-   "holders_date": "2026-11-27",
+   "prem": -0.035,
+   "aum": 663.93,
+   "volume": 23597,
+   "volume_date": "2026-12-07",
+   "holders": 248930,
+   "holders_units": 2341897000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.4,
     "custody": 0.035,
@@ -1414,7 +1414,7 @@
     "freq": "季配",
     "ttm": 5.73,
     "count": 4,
-    "yield": 19.26,
+    "yield": 20.22,
     "last": {
      "date": "2026-10-19",
      "amount": 2.0
@@ -1422,20 +1422,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 391,
-    "holders_w4": 9585,
-    "holders_w13": 107656,
-    "holders_w4_pct": 4.0,
-    "flow_w1": 5.83,
-    "flow_w4": 52.7,
-    "flow_w13": 345.17,
+    "date": "2026-12-04",
+    "holders_w1": -573,
+    "holders_w4": 2771,
+    "holders_w13": 106751,
+    "holders_w4_pct": 1.13,
+    "flow_w1": 2.38,
+    "flow_w4": 30.34,
+    "flow_w13": 342.76,
     "weeks": [
-     [
-      "2026-09-04",
-      332,
-      4.79
-     ],
      [
       "2026-09-11",
       -1031,
@@ -1495,6 +1490,11 @@
       "2026-11-27",
       391,
       5.83
+     ],
+     [
+      "2026-12-04",
+      -573,
+      2.38
      ]
     ]
    }
@@ -1505,21 +1505,21 @@
    "type": "海外",
    "market": "上市",
    "mis_name": "國泰智能電動車",
-   "price": 39.69,
-   "nav": 40.61,
-   "prem_src": -2.27,
-   "prev_nav": 41.03,
-   "units": 351884000.0,
-   "units_chg": 0.0,
-   "quote_date": "2026-12-04",
-   "quote_time": "16:59:56",
-   "prem": -2.265,
-   "aum": 142.9,
-   "volume": 1675,
-   "volume_date": "2026-12-04",
-   "holders": 54891,
-   "holders_units": 352384000.0,
-   "holders_date": "2026-11-27",
+   "price": 38.74,
+   "nav": 38.89,
+   "prem_src": -0.39,
+   "prev_nav": 39.22,
+   "units": 351384000.0,
+   "units_chg": -500000.0,
+   "quote_date": "2026-12-07",
+   "quote_time": "16:59:58",
+   "prem": -0.386,
+   "aum": 136.65,
+   "volume": 590,
+   "volume_date": "2026-12-07",
+   "holders": 54702,
+   "holders_units": 351884000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.9,
     "custody": 0.2,
@@ -1539,20 +1539,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": -94,
-    "holders_w4": -588,
-    "holders_w13": -2382,
-    "holders_w4_pct": -1.06,
-    "flow_w1": -0.19,
-    "flow_w4": 0.66,
-    "flow_w13": -2.94,
+    "date": "2026-12-04",
+    "holders_w1": -189,
+    "holders_w4": -590,
+    "holders_w13": -2474,
+    "holders_w4_pct": -1.07,
+    "flow_w1": -0.2,
+    "flow_w4": 0.46,
+    "flow_w13": -2.93,
     "weeks": [
-     [
-      "2026-09-04",
-      -97,
-      -0.21
-     ],
      [
       "2026-09-11",
       -234,
@@ -1612,6 +1607,11 @@
       "2026-11-27",
       -94,
       -0.19
+     ],
+     [
+      "2026-12-04",
+      -189,
+      -0.2
      ]
     ]
    }
@@ -1622,21 +1622,21 @@
    "type": "海外",
    "market": "上市",
    "mis_name": "中信台日韓PCB",
-   "price": 7.46,
-   "nav": 7.45,
-   "prem_src": 0.13,
-   "prev_nav": 7.88,
+   "price": 6.88,
+   "nav": 6.98,
+   "prem_src": -1.43,
+   "prev_nav": 7.45,
    "units": 1803045000.0,
-   "units_chg": 29000000.0,
-   "quote_date": "2026-12-04",
+   "units_chg": 0.0,
+   "quote_date": "2026-12-07",
    "quote_time": "17:00:01",
-   "prem": 0.134,
-   "aum": 134.33,
-   "volume": 100678,
-   "volume_date": "2026-12-04",
-   "holders": 91772,
-   "holders_units": 1678045000.0,
-   "holders_date": "2026-11-27",
+   "prem": -1.433,
+   "aum": 125.85,
+   "volume": 67225,
+   "volume_date": "2026-12-07",
+   "holders": 90759,
+   "holders_units": 1774045000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.75,
     "custody": 0.1,
@@ -1656,14 +1656,14 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 3942,
-    "holders_w4": 10170,
-    "holders_w13": null,
-    "holders_w4_pct": 12.46,
-    "flow_w1": 10.37,
-    "flow_w4": 32.33,
-    "flow_w13": null,
+    "date": "2026-12-04",
+    "holders_w1": -1013,
+    "holders_w4": 3688,
+    "holders_w13": 57856,
+    "holders_w4_pct": 4.24,
+    "flow_w1": 7.15,
+    "flow_w4": 26.28,
+    "flow_w13": 109.91,
     "weeks": [
      [
       "2026-09-11",
@@ -1724,6 +1724,11 @@
       "2026-11-27",
       3942,
       10.37
+     ],
+     [
+      "2026-12-04",
+      -1013,
+      7.15
      ]
     ]
    }
@@ -1734,21 +1739,21 @@
    "type": "海外",
    "market": "上市",
    "mis_name": "富邦越南",
-   "price": 16.85,
-   "nav": 17.12,
-   "prem_src": -1.58,
-   "prev_nav": 16.95,
+   "price": 17.03,
+   "nav": 17.25,
+   "prem_src": -1.28,
+   "prev_nav": 17.1,
    "units": 549238000.0,
    "units_chg": 0.0,
-   "quote_date": "2026-12-04",
+   "quote_date": "2026-12-07",
    "quote_time": "17:05:00",
-   "prem": -1.577,
-   "aum": 94.03,
-   "volume": 1350,
-   "volume_date": "2026-12-04",
-   "holders": 45684,
-   "holders_units": 553738000.0,
-   "holders_date": "2026-11-27",
+   "prem": -1.275,
+   "aum": 94.74,
+   "volume": 4973,
+   "volume_date": "2026-12-07",
+   "holders": 45650,
+   "holders_units": 549238000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.99,
     "custody": 0.23,
@@ -1768,20 +1773,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": -305,
-    "holders_w4": -1731,
-    "holders_w13": -3462,
-    "holders_w4_pct": -3.65,
-    "flow_w1": -1.47,
-    "flow_w4": -6.32,
-    "flow_w13": -9.56,
+    "date": "2026-12-04",
+    "holders_w1": -34,
+    "holders_w4": -966,
+    "holders_w13": -3164,
+    "holders_w4_pct": -2.07,
+    "flow_w1": -0.77,
+    "flow_w4": -6.0,
+    "flow_w13": -9.47,
     "weeks": [
-     [
-      "2026-09-04",
-      -332,
-      -0.86
-     ],
      [
       "2026-09-11",
       -516,
@@ -1841,6 +1841,11 @@
       "2026-11-27",
       -305,
       -1.47
+     ],
+     [
+      "2026-12-04",
+      -34,
+      -0.77
      ]
     ]
    }
@@ -1851,25 +1856,25 @@
    "type": "海外",
    "market": "上市",
    "mis_name": "台新美國電力基建息收ETF基金（原名稱：新光美國電力基建息收ETF基金）",
-   "price": 14.62,
-   "nav": 14.9,
-   "prem_src": -1.93,
-   "prev_nav": 14.87,
-   "units": 571316000.0,
-   "units_chg": -3500000.0,
-   "quote_date": "2026-12-04",
-   "quote_time": "16:59:45",
-   "prem": -1.879,
-   "aum": 85.13,
-   "volume": 5147,
-   "volume_date": "2026-12-04",
-   "holders": 51383,
-   "holders_units": 580316000.0,
-   "holders_date": "2026-11-27",
+   "price": 14.39,
+   "nav": 14.49,
+   "prem_src": -0.7,
+   "prev_nav": 14.5,
+   "units": 570316000.0,
+   "units_chg": -1000000.0,
+   "quote_date": "2026-12-07",
+   "quote_time": "16:59:46",
+   "prem": -0.69,
+   "aum": 82.64,
+   "volume": 3594,
+   "volume_date": "2026-12-07",
+   "holders": 51021,
+   "holders_units": 571316000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.68,
-    "custody": 0.1559,
-    "total": 0.8359,
+    "custody": 0.1561,
+    "total": 0.8361,
     "tiered": true,
     "note": "經理費 0.68%；保管費 50億以下 0.16%、超過部分 0.15%",
     "source": "https://www.stockfeel.com.tw/?p=251831",
@@ -1880,7 +1885,7 @@
     "freq": "季配",
     "ttm": 0.4,
     "count": 2,
-    "yield": 2.74,
+    "yield": 2.78,
     "last": {
      "date": "2026-10-16",
      "amount": 0.3
@@ -1888,20 +1893,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": -561,
-    "holders_w4": -2254,
-    "holders_w13": -3211,
-    "holders_w4_pct": -4.2,
-    "flow_w1": -2.04,
-    "flow_w4": -5.82,
-    "flow_w13": -1.5,
+    "date": "2026-12-04",
+    "holders_w1": -362,
+    "holders_w4": -1969,
+    "holders_w13": -4388,
+    "holders_w4_pct": -3.72,
+    "flow_w1": -1.34,
+    "flow_w4": -5.73,
+    "flow_w13": -5.8,
     "weeks": [
-     [
-      "2026-09-04",
-      815,
-      2.96
-     ],
      [
       "2026-09-11",
       -208,
@@ -1961,6 +1961,11 @@
       "2026-11-27",
       -561,
       -2.04
+     ],
+     [
+      "2026-12-04",
+      -362,
+      -1.34
      ]
     ]
    }
@@ -1971,21 +1976,21 @@
    "type": "海外",
    "market": "上市",
    "mis_name": "元大全球5G",
-   "price": 73.3,
-   "nav": 73.08,
-   "prem_src": 0.3,
-   "prev_nav": 76.0,
+   "price": 71.0,
+   "nav": 70.71,
+   "prem_src": 0.41,
+   "prev_nav": 72.34,
    "units": 95524000.0,
    "units_chg": 0.0,
-   "quote_date": "2026-12-04",
-   "quote_time": "17:00:00",
-   "prem": 0.301,
-   "aum": 69.81,
-   "volume": 366,
-   "volume_date": "2026-12-04",
-   "holders": 20579,
-   "holders_units": 93524000.0,
-   "holders_date": "2026-11-27",
+   "quote_date": "2026-12-07",
+   "quote_time": "16:59:45",
+   "prem": 0.41,
+   "aum": 67.55,
+   "volume": 113,
+   "volume_date": "2026-12-07",
+   "holders": 20447,
+   "holders_units": 95524000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.9,
     "custody": 0.23,
@@ -2005,20 +2010,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": -29,
-    "holders_w4": -249,
-    "holders_w13": -2936,
-    "holders_w4_pct": -1.2,
-    "flow_w1": -0.35,
-    "flow_w4": 0.27,
-    "flow_w13": -1.08,
+    "date": "2026-12-04",
+    "holders_w1": -132,
+    "holders_w4": -318,
+    "holders_w13": -2852,
+    "holders_w4_pct": -1.53,
+    "flow_w1": 1.46,
+    "flow_w4": 0.38,
+    "flow_w13": 0.38,
     "weeks": [
-     [
-      "2026-09-04",
-      -216,
-      0.0
-     ],
      [
       "2026-09-11",
       -302,
@@ -2078,6 +2078,11 @@
       "2026-11-27",
       -29,
       -0.35
+     ],
+     [
+      "2026-12-04",
+      -132,
+      1.46
      ]
     ]
    }
@@ -2088,21 +2093,21 @@
    "type": "海外",
    "market": "上市",
    "mis_name": "貝萊德世界股票",
-   "price": 9.89,
-   "nav": 9.87,
-   "prem_src": 0.24,
-   "prev_nav": 9.94,
-   "units": 943804000.0,
-   "units_chg": 0.0,
-   "quote_date": "2026-12-04",
+   "price": 9.84,
+   "nav": 9.8,
+   "prem_src": 0.37,
+   "prev_nav": 9.85,
+   "units": 952304000.0,
+   "units_chg": 8500000.0,
+   "quote_date": "2026-12-07",
    "quote_time": "17:09:45",
-   "prem": 0.203,
-   "aum": 93.15,
-   "volume": 6843,
-   "volume_date": "2026-12-04",
-   "holders": 60655,
-   "holders_units": 925804000.0,
-   "holders_date": "2026-11-27",
+   "prem": 0.408,
+   "aum": 93.33,
+   "volume": 9836,
+   "volume_date": "2026-12-07",
+   "holders": 60681,
+   "holders_units": 943804000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.45,
     "custody": 0.1361,
@@ -2122,20 +2127,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 893,
-    "holders_w4": 500,
-    "holders_w13": 6023,
-    "holders_w4_pct": 0.83,
-    "flow_w1": 4.1,
-    "flow_w4": 6.1,
-    "flow_w13": 25.51,
+    "date": "2026-12-04",
+    "holders_w1": 26,
+    "holders_w4": 1691,
+    "holders_w13": 2823,
+    "holders_w4_pct": 2.87,
+    "flow_w1": 1.78,
+    "flow_w4": 7.88,
+    "flow_w13": 20.08,
     "weeks": [
-     [
-      "2026-09-04",
-      3226,
-      7.21
-     ],
      [
       "2026-09-11",
       1627,
@@ -2195,6 +2195,11 @@
       "2026-11-27",
       893,
       4.1
+     ],
+     [
+      "2026-12-04",
+      26,
+      1.78
      ]
     ]
    }
@@ -2205,21 +2210,21 @@
    "type": "海外",
    "market": "上市",
    "mis_name": "元大全球AI",
-   "price": 94.1,
-   "nav": 95.0,
-   "prem_src": -0.95,
-   "prev_nav": 96.79,
+   "price": 92.35,
+   "nav": 92.49,
+   "prem_src": -0.15,
+   "prev_nav": 93.23,
    "units": 47748000.0,
    "units_chg": 0.0,
-   "quote_date": "2026-12-04",
-   "quote_time": "17:00:00",
-   "prem": -0.947,
-   "aum": 45.36,
-   "volume": 542,
-   "volume_date": "2026-12-04",
-   "holders": 22327,
+   "quote_date": "2026-12-07",
+   "quote_time": "16:59:45",
+   "prem": -0.151,
+   "aum": 44.16,
+   "volume": 548,
+   "volume_date": "2026-12-07",
+   "holders": 22226,
    "holders_units": 47748000.0,
-   "holders_date": "2026-11-27",
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.9,
     "custody": 0.26,
@@ -2239,20 +2244,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 23,
-    "holders_w4": -77,
-    "holders_w13": -494,
-    "holders_w4_pct": -0.34,
+    "date": "2026-12-04",
+    "holders_w1": -101,
+    "holders_w4": -136,
+    "holders_w13": -522,
+    "holders_w4_pct": -0.61,
     "flow_w1": 0.0,
-    "flow_w4": 0.93,
+    "flow_w4": 0.0,
     "flow_w13": 0.93,
     "weeks": [
-     [
-      "2026-09-04",
-      -73,
-      0.0
-     ],
      [
       "2026-09-11",
       -174,
@@ -2312,6 +2312,11 @@
       "2026-11-27",
       23,
       0.0
+     ],
+     [
+      "2026-12-04",
+      -101,
+      0.0
      ]
     ]
    }
@@ -2322,21 +2327,21 @@
    "type": "海外",
    "market": "上市",
    "mis_name": "大華韓國KOSPI 50",
-   "price": 8.65,
-   "nav": 8.61,
-   "prem_src": 0.46,
-   "prev_nav": 9.05,
-   "units": 531370000.0,
-   "units_chg": -1000000.0,
-   "quote_date": "2026-12-04",
-   "quote_time": "16:59:48",
-   "prem": 0.465,
-   "aum": 45.75,
-   "volume": 33918,
-   "volume_date": "2026-12-04",
-   "holders": 19576,
-   "holders_units": 540870000.0,
-   "holders_date": "2026-11-27",
+   "price": 8.55,
+   "nav": 8.59,
+   "prem_src": -0.47,
+   "prev_nav": 8.6,
+   "units": 526370000.0,
+   "units_chg": -5000000.0,
+   "quote_date": "2026-12-07",
+   "quote_time": "16:59:56",
+   "prem": -0.466,
+   "aum": 45.22,
+   "volume": 14350,
+   "volume_date": "2026-12-07",
+   "holders": 18931,
+   "holders_units": 532370000.0,
+   "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.3,
     "custody": 0.14,
@@ -2356,20 +2361,15 @@
     "next": null
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": 256,
-    "holders_w4": 429,
-    "holders_w13": 8477,
-    "holders_w4_pct": 2.24,
-    "flow_w1": -1.93,
-    "flow_w4": -3.0,
-    "flow_w13": 21.37,
+    "date": "2026-12-04",
+    "holders_w1": -645,
+    "holders_w4": -524,
+    "holders_w13": 6346,
+    "holders_w4_pct": -2.69,
+    "flow_w1": -0.73,
+    "flow_w4": -3.06,
+    "flow_w13": 20.69,
     "weeks": [
-     [
-      "2026-09-04",
-      1486,
-      -0.05
-     ],
      [
       "2026-09-11",
       119,
@@ -2429,6 +2429,11 @@
       "2026-11-27",
       256,
       -1.93
+     ],
+     [
+      "2026-12-04",
+      -645,
+      -0.73
      ]
     ]
    }
@@ -2439,25 +2444,25 @@
    "type": "債券",
    "market": "上櫃",
    "mis_name": "中信高評級公司債",
-   "price": 32.8,
-   "nav": 32.87,
-   "prem_src": -0.21,
-   "prev_nav": 32.7797,
-   "units": 3310790000.0,
-   "units_chg": 0.0,
-   "quote_date": "2026-12-04",
+   "price": 32.87,
+   "nav": 32.8573,
+   "prem_src": 0.04,
+   "prev_nav": 33.0126,
+   "units": 3308790000.0,
+   "units_chg": -2000000.0,
+   "quote_date": "2026-12-07",
    "quote_time": "17:00:01",
-   "prem": -0.213,
-   "aum": 1088.26,
-   "volume": 571,
-   "volume_date": "2026-12-04",
-   "holders": 38114,
-   "holders_units": 3313790000.0,
-   "holders_date": "2026-11-27",
+   "prem": 0.039,
+   "aum": 1087.18,
+   "volume": 2173,
+   "volume_date": "2026-12-07",
+   "holders": 38030,
+   "holders_units": 3310790000.0,
+   "holders_date": "2026-12-04",
    "fee": {
-    "mgmt": 0.2211,
+    "mgmt": 0.2212,
     "custody": 0.0879,
-    "total": 0.309,
+    "total": 0.3091,
     "tiered": true,
     "note": "經理費：30億以下 0.40%、30–200億 0.30%、200億以上 0.20%；保管費：30億以下 0.14%、30–200億 0.12%、200億以上 0.08%",
     "source": "https://www.wantgoo.com/stock/etf/00772b/profile",
@@ -2468,7 +2473,7 @@
     "freq": "月配",
     "ttm": 1.661,
     "count": 12,
-    "yield": 5.06,
+    "yield": 5.05,
     "last": {
      "date": "2026-11-17",
      "amount": 0.14
@@ -2479,20 +2484,15 @@
     }
    },
    "flow": {
-    "date": "2026-11-27",
-    "holders_w1": -416,
-    "holders_w4": -1586,
-    "holders_w13": -2770,
-    "holders_w4_pct": -3.99,
-    "flow_w1": -7.59,
-    "flow_w4": -21.85,
-    "flow_w13": -17.3,
+    "date": "2026-12-04",
+    "holders_w1": -84,
+    "holders_w4": -1112,
+    "holders_w13": -2832,
+    "holders_w4_pct": -2.84,
+    "flow_w1": -0.99,
+    "flow_w4": -17.53,
+    "flow_w13": -19.93,
     "weeks": [
-     [
-      "2026-09-04",
-      -22,
-      1.64
-     ],
      [
       "2026-09-11",
       -203,
@@ -2552,6 +2552,11 @@
       "2026-11-27",
       -416,
       -7.59
+     ],
+     [
+      "2026-12-04",
+      -84,
+      -0.99
      ]
     ]
    }
