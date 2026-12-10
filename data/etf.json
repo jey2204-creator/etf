@@ -1,57 +1,60 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T05:23:57+08:00",
+ "generated_at": "2026-12-10T08:21:16+08:00",
  "sources": {
   "mis": {
    "name": "證交所 MIS（市價、淨值、單位數）",
    "ok": true,
-   "as_of": "2026-12-09",
-   "fetched_at": "2026-12-10T05:23:57+08:00"
+   "as_of": "2026-12-10",
+   "fetched_at": "2026-12-10T08:21:16+08:00"
   },
   "twse_quotes": {
    "name": "證交所 每日收盤行情（上市成交量）",
    "ok": true,
    "as_of": "2026-12-09",
-   "fetched_at": "2026-12-10T05:23:57+08:00"
+   "fetched_at": "2026-12-10T08:21:16+08:00"
   },
   "tpex_quotes": {
    "name": "櫃買中心 上櫃行情（上櫃成交量）",
    "ok": true,
    "as_of": "2026-12-09",
-   "fetched_at": "2026-12-10T05:23:57+08:00"
+   "fetched_at": "2026-12-10T08:21:16+08:00"
   },
   "tdcc": {
    "name": "集保 股權分散表（受益人數）",
    "ok": true,
    "as_of": "2026-12-04",
-   "fetched_at": "2026-12-10T05:23:57+08:00"
+   "fetched_at": "2026-12-10T08:21:16+08:00"
   },
   "twse_div": {
    "name": "證交所 除權息結果（配息）",
    "ok": true,
    "as_of": "2026-12-10",
-   "fetched_at": "2026-12-10T05:23:57+08:00"
+   "fetched_at": "2026-12-10T08:21:16+08:00"
   },
   "tpex_div": {
    "name": "櫃買 除權息結果（配息）",
    "ok": true,
    "as_of": "2026-12-10",
-   "fetched_at": "2026-12-10T05:23:57+08:00"
+   "fetched_at": "2026-12-10T08:21:16+08:00"
   },
   "twse_pre": {
    "name": "證交所 除權息預告",
    "ok": true,
    "as_of": null,
-   "fetched_at": "2026-12-10T05:23:57+08:00"
+   "fetched_at": "2026-12-10T08:21:16+08:00"
   },
   "tpex_pre": {
    "name": "櫃買 除權息預告",
    "ok": true,
    "as_of": null,
-   "fetched_at": "2026-12-10T05:23:57+08:00"
+   "fetched_at": "2026-12-10T08:21:16+08:00"
   }
  },
- "warnings": [],
+ "warnings": [
+  "00878：沒有市價",
+  "00893：沒有市價"
+ ],
  "etfs": [
   {
    "code": "0050",
@@ -299,16 +302,16 @@
    "type": "高股息",
    "market": "上市",
    "mis_name": "國泰永續高股息(基金之配息來源可能為收益平準金且並無保證收益及配息)",
-   "price": 28.2,
-   "nav": 28.18,
-   "prem_src": 0.07,
-   "prev_nav": 28.45,
-   "units": 20458790000.0,
-   "units_chg": 20000000.0,
-   "quote_date": "2026-12-09",
-   "quote_time": "16:59:49",
-   "prem": 0.071,
-   "aum": 5765.29,
+   "price": null,
+   "nav": null,
+   "prem_src": null,
+   "prev_nav": 28.17,
+   "units": 20476290000.0,
+   "units_chg": 17500000.0,
+   "quote_date": "2026-12-10",
+   "quote_time": "07:54:49",
+   "prem": null,
+   "aum": 5768.17,
    "volume": 39908,
    "volume_date": "2026-12-09",
    "holders": 1828147,
@@ -328,7 +331,7 @@
     "freq": "季配",
     "ttm": 3.34,
     "count": 4,
-    "yield": 11.84,
+    "yield": null,
     "last": {
      "date": "2026-11-17",
      "amount": 1.25
@@ -546,12 +549,12 @@
    "nav": 203.48,
    "prem_src": -0.19,
    "prev_nav": 205.26,
-   "units": 1969540000.0,
-   "units_chg": 500000.0,
+   "units": 1971040000.0,
+   "units_chg": 1500000.0,
    "quote_date": "2026-12-09",
    "quote_time": "17:05:00",
    "prem": -0.187,
-   "aum": 4007.62,
+   "aum": 4010.67,
    "volume": 3109,
    "volume_date": "2026-12-09",
    "holders": 761821,
@@ -1147,7 +1150,7 @@
    "prem_src": -0.17,
    "prev_nav": 53.1,
    "units": 2705500000.0,
-   "units_chg": -1500000.0,
+   "units_chg": 0.0,
    "quote_date": "2026-12-09",
    "quote_time": "17:05:00",
    "prem": -0.171,
@@ -1505,16 +1508,16 @@
    "type": "海外",
    "market": "上市",
    "mis_name": "國泰智能電動車",
-   "price": 36.43,
-   "nav": 36.8,
-   "prem_src": -1.01,
-   "prev_nav": 36.94,
+   "price": null,
+   "nav": null,
+   "prem_src": null,
+   "prev_nav": null,
    "units": 350884000.0,
    "units_chg": 0.0,
-   "quote_date": "2026-12-09",
-   "quote_time": "16:59:49",
-   "prem": -1.005,
-   "aum": 129.13,
+   "quote_date": "2026-12-10",
+   "quote_time": "07:54:49",
+   "prem": null,
+   "aum": null,
    "volume": 507,
    "volume_date": "2026-12-09",
    "holders": 54702,
@@ -1744,7 +1747,7 @@
    "prem_src": -2.31,
    "prev_nav": 17.0,
    "units": 546238000.0,
-   "units_chg": -1500000.0,
+   "units_chg": 0.0,
    "quote_date": "2026-12-09",
    "quote_time": "17:05:00",
    "prem": -2.309,
@@ -2094,15 +2097,15 @@
    "market": "上市",
    "mis_name": "貝萊德世界股票",
    "price": 9.76,
-   "nav": 9.75,
-   "prem_src": 0.11,
-   "prev_nav": 9.78,
+   "nav": 9.83,
+   "prem_src": -0.7,
+   "prev_nav": 9.79,
    "units": 968304000.0,
    "units_chg": 10500000.0,
-   "quote_date": "2026-12-09",
-   "quote_time": "17:09:45",
-   "prem": 0.103,
-   "aum": 94.41,
+   "quote_date": "2026-12-10",
+   "quote_time": "08:20:30",
+   "prem": -0.712,
+   "aum": 95.18,
    "volume": 5366,
    "volume_date": "2026-12-09",
    "holders": 60681,
@@ -2110,8 +2113,8 @@
    "holders_date": "2026-12-04",
    "fee": {
     "mgmt": 0.45,
-    "custody": 0.1359,
-    "total": 0.5859,
+    "custody": 0.1358,
+    "total": 0.5858,
     "tiered": true,
     "note": "經理費 150億以下 0.45%、超過部分 0.40%；保管費 50億以下 0.15%、50–100億 0.12%、100億以上 0.10%",
     "source": "https://www.businesstoday.com.tw/article/category/183013/post/202607140024/",
