@@ -1,55 +1,54 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T22:22:43+08:00",
+ "generated_at": "2026-12-23T01:13:47+08:00",
  "sources": {
   "mis": {
    "name": "證交所 MIS（市價、淨值、單位數）",
    "ok": true,
    "as_of": "2026-12-22",
-   "fetched_at": "2026-12-22T22:22:43+08:00"
+   "fetched_at": "2026-12-23T01:13:47+08:00"
   },
   "twse_quotes": {
    "name": "證交所 每日收盤行情（上市成交量）",
    "ok": true,
    "as_of": "2026-12-22",
-   "fetched_at": "2026-12-22T22:22:43+08:00"
+   "fetched_at": "2026-12-23T01:13:47+08:00"
   },
   "tpex_quotes": {
    "name": "櫃買中心 上櫃行情（上櫃成交量）",
    "ok": true,
    "as_of": "2026-12-22",
-   "fetched_at": "2026-12-22T22:22:43+08:00"
+   "fetched_at": "2026-12-23T01:13:47+08:00"
   },
   "tdcc": {
    "name": "集保 股權分散表（受益人數）",
    "ok": true,
    "as_of": "2026-12-18",
-   "fetched_at": "2026-12-22T22:22:43+08:00"
+   "fetched_at": "2026-12-23T01:13:47+08:00"
   },
   "twse_div": {
    "name": "證交所 除權息結果（配息）",
-   "ok": false,
-   "as_of": "2026-12-22",
-   "fetched_at": "2026-12-22T03:25:48+08:00",
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "as_of": "2026-12-23",
+   "fetched_at": "2026-12-23T01:13:47+08:00"
   },
   "tpex_div": {
    "name": "櫃買 除權息結果（配息）",
    "ok": true,
-   "as_of": "2026-12-22",
-   "fetched_at": "2026-12-22T22:22:43+08:00"
+   "as_of": "2026-12-23",
+   "fetched_at": "2026-12-23T01:13:47+08:00"
   },
   "twse_pre": {
    "name": "證交所 除權息預告",
    "ok": true,
    "as_of": null,
-   "fetched_at": "2026-12-22T22:22:43+08:00"
+   "fetched_at": "2026-12-23T01:13:47+08:00"
   },
   "tpex_pre": {
    "name": "櫃買 除權息預告",
    "ok": true,
    "as_of": null,
-   "fetched_at": "2026-12-22T22:22:43+08:00"
+   "fetched_at": "2026-12-23T01:13:47+08:00"
   }
  },
  "warnings": [],
@@ -89,7 +88,7 @@
     "freq": "半年配",
     "ttm": 1.6,
     "count": 2,
-    "yield": 1.72,
+    "yield": 1.77,
     "last": {
      "date": "2026-07-21",
      "amount": 0.6
@@ -209,7 +208,7 @@
     "freq": "季配",
     "ttm": 4.936,
     "count": 4,
-    "yield": 10.75,
+    "yield": 10.91,
     "last": {
      "date": "2026-10-22",
      "amount": 1.72
@@ -329,7 +328,7 @@
     "freq": "季配",
     "ttm": 3.34,
     "count": 4,
-    "yield": 11.81,
+    "yield": 11.94,
     "last": {
      "date": "2026-11-17",
      "amount": 1.25
@@ -449,7 +448,7 @@
     "freq": "季配",
     "ttm": 4.13,
     "count": 4,
-    "yield": 15.71,
+    "yield": 15.79,
     "last": {
      "date": "2026-12-16",
      "amount": 1.25
@@ -569,7 +568,7 @@
     "freq": "半年配",
     "ttm": 8.63,
     "count": 2,
-    "yield": 4.11,
+    "yield": 4.24,
     "last": {
      "date": "2026-11-17",
      "amount": 3.88
@@ -689,7 +688,7 @@
     "freq": "季配",
     "ttm": 1.83,
     "count": 4,
-    "yield": 8.65,
+    "yield": 9.13,
     "last": {
      "date": "2026-12-16",
      "amount": 0.16
@@ -926,7 +925,7 @@
     "freq": "月配",
     "ttm": 0.864,
     "count": 12,
-    "yield": 6.05,
+    "yield": 6.04,
     "last": {
      "date": "2026-12-16",
      "amount": 0.072
@@ -1163,7 +1162,7 @@
     "freq": "年配",
     "ttm": 1.199,
     "count": 1,
-    "yield": 2.2,
+    "yield": 2.26,
     "last": {
      "date": "2026-04-20",
      "amount": 1.199
@@ -1283,7 +1282,7 @@
     "freq": "月配",
     "ttm": 3.11,
     "count": 12,
-    "yield": 13.38,
+    "yield": 13.35,
     "last": {
      "date": "2026-12-17",
      "amount": 0.38
@@ -1403,7 +1402,7 @@
     "freq": "季配",
     "ttm": 5.73,
     "count": 4,
-    "yield": 19.45,
+    "yield": 19.54,
     "last": {
      "date": "2026-10-19",
      "amount": 2.0
@@ -1874,7 +1873,7 @@
     "freq": "季配",
     "ttm": 0.4,
     "count": 2,
-    "yield": 2.79,
+    "yield": 2.8,
     "last": {
      "date": "2026-10-16",
      "amount": 0.3
